@@ -9,6 +9,7 @@
     <meta name="theme-color" content="#060A14" />
     <meta name="description" content="PoliMusic - Listado de canciones disponibles para el usuario autenticado." />
     <title>PoliMusic &middot; Song list</title>
+    <link rel="stylesheet" href="css/Site.css" />
     <link rel="stylesheet" href="css/Song.css" />
 </head>
 <body>
@@ -65,7 +66,7 @@
                 </div>
 
                 <div class="hero-actions">
-                    <asp:LinkButton ID="lnkLogout" runat="server" CssClass="btn-logout" OnClick="LnkLogout_Click" CausesValidation="false">Logout</asp:LinkButton>
+                    <asp:LinkButton ID="lnkLogout" runat="server" CssClass="btn btn-outline" OnClick="LnkLogout_Click" CausesValidation="false">Logout</asp:LinkButton>
                 </div>
             </section>
 

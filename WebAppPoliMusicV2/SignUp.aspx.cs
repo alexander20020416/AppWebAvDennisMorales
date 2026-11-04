@@ -18,6 +18,8 @@ namespace WebAppPoliMusicV2
 
         protected void btnSumbit_Click(object sender, EventArgs e)
         {
+            // El mismo Label se usa para errores y para el mensaje de éxito.
+            lblMessage.CssClass = "alert alert-error";
             string messageValidations = string.Empty;
             string userName = txtUserName.Text;
             string password = txtPassword.Text;
@@ -77,6 +79,7 @@ namespace WebAppPoliMusicV2
             }
             user.Password = Util.Hash.GeneratePasswordHash(password);
             new BLL.User(strConnString).Save(user);
+            lblMessage.CssClass = "alert alert-success";
             lblMessage.Text = "User registered successfully!. Please go to login page.";
         }
         public string UserFieldsRequiredValidations(Entities.User user)
