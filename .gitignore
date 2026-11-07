@@ -3,3 +3,6 @@
 bin
 Debug
 *.csproj.user
+/packages
+obj/
+*.user
