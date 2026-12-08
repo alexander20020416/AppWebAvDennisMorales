@@ -1,0 +1,119 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #10131d;
+    color: #f4f6fb;
+    font: 16px/1.5 "Segoe UI", Arial, sans-serif;
+}
+
+a {
+    color: #a9b5ff;
+}
+
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px max(24px, calc((100% - 1100px) / 2));
+    background: #191e2d;
+}
+
+.brand {
+    color: #fff;
+    font-size: 1.15rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.brand span {
+    color: #a9b5ff;
+}
+
+.container {
+    width: min(1100px, calc(100% - 32px));
+    margin: 38px auto;
+}
+
+.hero,
+.panel {
+    margin-bottom: 22px;
+    padding: 26px;
+    border: 1px solid #2b3246;
+    border-radius: 14px;
+    background: #191e2d;
+}
+
+.eyebrow {
+    color: #a9b5ff;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .08em;
+}
+
+h1,
+h2 {
+    margin-top: 0;
+}
+
+.button {
+    display: inline-block;
+    padding: 10px 16px;
+    border-radius: 8px;
+    background: #6678f5;
+    color: #fff;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.message {
+    display: block;
+    margin-top: 16px;
+}
+
+.success {
+    color: #75e0a1;
+}
+
+.error {
+    color: #ff9a9a;
+}
+
+.song-grid {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.song-grid th,
+.song-grid td {
+    padding: 12px;
+    border-bottom: 1px solid #30374a;
+    text-align: left;
+}
+
+.song-grid th {
+    color: #a9b5ff;
+}
+
+.song-grid audio {
+    width: min(360px, 100%);
+}
+
+.site-footer {
+    padding: 22px;
+    color: #aab1c3;
+    text-align: center;
+}
+
+@media (max-width: 640px) {
+    .site-header {
+        padding: 16px;
+    }
+
+    .hero,
+    .panel {
+        padding: 18px;
+    }
+}

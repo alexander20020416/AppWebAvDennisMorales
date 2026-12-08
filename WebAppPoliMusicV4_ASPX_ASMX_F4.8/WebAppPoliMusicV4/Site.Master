@@ -1,0 +1,24 @@
+<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.Master.cs" Inherits="WebAppPoliMusicV4.SiteMaster" %>
+<!DOCTYPE html>
+<html lang="es">
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PoliMusic - Dennis.Morales</title>
+    <link href="~/Content/Site.css" rel="stylesheet" runat="server" />
+</head>
+<body>
+    <form id="form1" runat="server">
+        <header class="site-header">
+            <a class="brand" runat="server" href="~/">PoliMusic <span>- Dennis.Morales</span></a>
+            <nav aria-label="Navegación principal">
+                <a runat="server" href="~/Song">Song</a>
+            </nav>
+        </header>
+        <main class="container">
+            <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+        </main>
+        <footer class="site-footer">Aplicaciones Web avanzadas · SOAP + XML</footer>
+    </form>
+</body>
+</html>
