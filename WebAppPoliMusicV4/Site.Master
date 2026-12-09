@@ -1,0 +1,45 @@
+<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.Master.cs" Inherits="WebAppPoliMusicV4.SiteMaster" %>
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <title></title>
+    <asp:ContentPlaceHolder ID="HeadContent" runat="server">
+    </asp:ContentPlaceHolder>
+    <style type="text/css">
+        body { font-family: Segoe UI, Arial, sans-serif; margin: 0; color: #212529; }
+        .navbar { background-color: #1b1f24; height: 58px; display: flex; align-items: center; padding: 0 22px; }
+        .navbar .brand { color: #ffffff; font-size: 21px; font-weight: 600; text-decoration: none; margin-right: 34px; }
+        .navbar .menu a { color: #c8ccd2; text-decoration: none; margin-right: 24px; font-size: 15px; }
+        .navbar .menu a:hover { color: #ffffff; }
+        .content { padding: 22px; }
+        .content h2 { margin-top: 0; font-weight: 500; }
+        table { border-collapse: collapse; }
+        table th, table td { border: 1px solid #cccccc; padding: 6px 10px; }
+        table th { background-color: #f2f2f2; text-align: left; }
+        footer { padding: 10px 22px; color: #666666; font-size: 12px; }
+    </style>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div class="navbar">
+            <a class="brand" href="Default.aspx">PoliMusic - Dennis Morales</a>
+            <span class="menu">
+                <a href="Default.aspx">Inicio</a>
+                <a href="About.aspx">Acerca de</a>
+                <a href="Song.aspx">Songs List</a>
+                <a href="Contact.aspx">Contacto</a>
+            </span>
+        </div>
+        <div class="content">
+            <asp:ContentPlaceHolder ID="MainContent" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+        <footer>
+            &copy; <%: DateTime.Now.Year %> - PoliMusic - Dennis Morales
+        </footer>
+    </form>
+</body>
+</html>
